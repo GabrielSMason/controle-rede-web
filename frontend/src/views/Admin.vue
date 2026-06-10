@@ -8,7 +8,6 @@
     </header>
 
     <main class="conteudo">
-      <!-- Lista de disciplinas -->
       <div v-if="!disciplinaSelecionada">
         <h2 class="secao-titulo">Disciplinas</h2>
         <p v-if="carregando" class="estado-msg">Carregando...</p>
@@ -28,8 +27,6 @@
           </div>
         </div>
       </div>
-
-      <!-- Detalhe da disciplina -->
       <div v-else>
         <div class="barra-nav">
           <button class="btn-voltar" @click="disciplinaSelecionada = null">
@@ -43,7 +40,6 @@
         <p v-if="carregando" class="estado-msg">Carregando...</p>
 
         <div v-else>
-          <!-- Cards de resumo -->
           <div class="grade-resumo">
             <div class="card-resumo">
               <span class="resumo-valor">{{ dados.totalAulas }}</span>
@@ -68,8 +64,6 @@
           <p v-if="dados.alunos.length === 0" class="estado-msg">
             Nenhum registro de presença sincronizado para esta disciplina.
           </p>
-
-          <!-- Tabela de frequências -->
           <div v-else class="tabela-container">
             <table class="tabela">
               <thead>
